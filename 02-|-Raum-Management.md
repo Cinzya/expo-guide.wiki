@@ -18,4 +18,5 @@ _**Die folgenden Eigenschaften lassen sich für Räume nach der Erstellung bearb
 ## Räume löschen
 Neben dem Raum in der Übersichtsliste lässt sich mit 🗑️ der jeweilige Raum löschen.
 
-_**Alle enthaltenen Items müssen gelöscht werden, bevor der Raum gelöscht werden kann.**_
+_Alle enthaltenen Items müssen gelöscht werden, bevor der Raum gelöscht werden kann._
+_**Diese Aktion kann nicht rückgängig gemacht werden.**_
